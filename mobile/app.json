@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "ENF Ora",
+    "slug": "enf-ora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": { "image": "./assets/icon.png", "resizeMode": "contain", "backgroundColor": "#0b1e3a" },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "it.walio.enftimestamp",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "ENF Ora usa la libreria foto solo per scegliere il video da analizzare.",
+        "NSCameraUsageDescription": "ENF Ora usa la fotocamera solo per registrare il video da analizzare.",
+        "NSMicrophoneUsageDescription": "ENF Ora usa il microfono solo per registrare l'audio del video da analizzare."
+      }
+    },
+    "android": {
+      "package": "it.walio.enftimestamp",
+      "permissions": ["android.permission.CAMERA", "android.permission.RECORD_AUDIO"],
+      "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#0b1e3a" }
+    },
+    "web": { "favicon": "./assets/icon.png" },
+    "plugins": [
+      "expo-document-picker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ENF Ora usa la libreria foto solo per scegliere il video da analizzare.",
+          "cameraPermission": "ENF Ora usa la fotocamera solo per registrare il video da analizzare.",
+          "microphonePermission": "ENF Ora usa il microfono solo per registrare l'audio del video da analizzare."
+        }
+      ]
+    ]
+  }
+}

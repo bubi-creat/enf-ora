@@ -1,0 +1,42 @@
+# Secrets / environment
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Grid reference data (large, re-downloadable from official sources)
+data/*
+!data/.gitkeep
+
+# User uploads and test media (may contain personal videos)
+uploads/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.m4a
+*.mp3
+
+# Analysis artifacts and diagnostics
+*.npz
+*.npy
+*.log
+*_out.txt
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
